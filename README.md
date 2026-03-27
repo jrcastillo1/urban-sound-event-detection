@@ -1,4 +1,4 @@
-# 🎧 Urban Sound Event Detection (SED) with CRNN
+# 🎧 Urban Sound Event Detection (SED) with Deep Learning - CRNN
 
 ## ❓ Main Question
 
