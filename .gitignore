@@ -1,0 +1,17 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Audio Files related to URBAN-SED
+*.jams
+*.txt
+*.wav
+*.tar
+URBAN-SED_v2.0.0/
